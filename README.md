@@ -30,16 +30,6 @@ Detail-oriented BCA graduate who enjoys cleaning data, building clear dashboards
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Java](https://img.shields.io/badge/Java_(Basics)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### 📊 Featured Projects
-
-**Retail Sales Data Analysis & Forecasting** — `Power BI` `Data Analysis`
-- Analyzed 24,800+ customer transaction records to find sales trends, patterns and demand insights
-- Cleaned, transformed and validated the data (ETL), then built interactive Power BI dashboards for non-technical stakeholders
-
-**Automated Loan Approval System** — `Process Automation` `Validation`
-- Designed validation logic and process documentation that reduced manual processing time by 70%
-- Built a user-friendly interface for applicants to submit requests and track status in real time
-
 ### 🎓 Education & Certifications
 
 - BCA – Pratap College, Amalner (8.57 CGPA, 2022–2025)
