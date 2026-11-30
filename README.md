@@ -1,30 +1,42 @@
-
-
 <h1 align="center">Hi 👋, I'm Mayur Patil</h1>
-<h3 align="center">Java Developer | Spring Boot | Backend & Full-Stack Enthusiast</h3>
 
-- 👯 Looking to collaborate on Java / Spring Boot projects 🤝 Open to Backend or Full-Stack Developer roles **👯 Looking to collaborate on Java / Spring Boot projects 🤝 Open to Backend or Full-Stack Developer roles**
+<h3 align="center">Data Analyst | SQL | Python | Data Visualization Enthusiast</h3>
 
--**💬 Ask me about 💬**
--  Java, Spring Boot, Hibernate (JPA), MySQL, REST APIs, JDBC
+---
 
--**📫 How to reach me**
-- 📫 Email: mp6979884@gmail.com
-- 🔗 LinkedIn: linkedin.com/in/mayur-patil-954ba4279
-- 💻 GitHub: github.com/Mayurpatil80**
+- 🤝 Looking to collaborate on data analysis and dashboard projects
+- 💼 Open to Data Analyst / Business Analyst roles
 
-- **⚡ Fun fact**
-- ⚡ I enjoy turning complex backend problems into simple, scalable solutions
+### 💬 Ask me about
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/mayur-patil-954ba4279" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/mayur-patil-954ba4279" height="30" width="40" /></a>
+- SQL, Python (Pandas, NumPy), Excel, Power BI
+- Data cleaning, EDA (Exploratory Data Analysis), and data visualization
+- MySQL, PostgreSQL, MongoDB
+
+### 📫 How to reach me
+
+- 📫 Email: [mp6979884@gmail.com](mailto:mp6979884@gmail.com)
+- 🔗 LinkedIn: [linkedin.com/in/mayur-patil-954ba4279](https://www.linkedin.com/in/mayur-patil-954ba4279)
+- 💻 GitHub: [github.com/Mayurpatil80](https://github.com/Mayurpatil80)
+
+### ⚡ Fun fact
+
+I enjoy turning messy data into clear insights that help people make better decisions.
+
+### 🔗 Connect with me
+
+<a href="https://www.linkedin.com/in/mayur-patil-954ba4279" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+### 🛠️ Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,mongodb,powerbi,pandas,numpy,jupyter,git,github" alt="Tools" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+### 📊 GitHub Stats
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/mayurpatil80"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="mayurpatil80" /></a></p><br><br>
-n fact: ...
--->
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Mayurpatil80&show_icons=true&theme=dark" alt="GitHub stats" />
+</p>
